@@ -1,0 +1,9 @@
+sequenceDiagram
+    participant browser
+    participant server
+
+
+    Note over browser: JS Code updates list element and adds data
+    browser->>server: POST /exampleapp/new_note_spa (content: JSON data)
+    activate server
+    server-->>browser: 201 Create ({"message":"note created"})
